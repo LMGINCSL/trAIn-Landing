@@ -37,6 +37,8 @@ body = body.replace(es_hidden, hidden)
 PAIRS = [
     # Catálogo nuevo (nombres del maestro 1.0.0) y cifra
     ('Todo empieza por <b>tu meta.</b>', 'It all starts with <b>your goal.</b>'),
+    # Franja de apoyos bajo el hero (los logos y sus alt son iguales en los dos idiomas)
+    ('<p id="partners-t" class="partners__t">Formamos parte de</p>', '<p id="partners-t" class="partners__t">We’re part of</p>'),
     ('<b class="stat-num">1.600+</b><span>ejercicios, cada uno con su vídeo y su ficha</span>', '<b class="stat-num">1,600+</b><span>exercises, each with a video and a technique card</span>'),
     ('Rotación externa de pie con banda elástica', 'Resistance band standing external rotation'),
     ('2×15 · calentamiento', '2×15 · warm-up'),

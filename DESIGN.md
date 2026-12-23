@@ -250,7 +250,7 @@ desde 768px. Todas las secciones con `clamp(48px, 6vw, 80px)` de aire arriba y a
 (el resto lo pone el hilo), y del título de cada sección a su contenido siempre
 `--head-gap` (24px en móvil, 36px en escritorio),
 sobre un fondo blanco continuo: no hay bandas de color entre secciones, el gris
-vive solo dentro de las tarjetas. Orden: hero → objetivos → por qué (móvil
+vive solo dentro de las tarjetas. Orden: hero → formamos parte de → objetivos → por qué (móvil
 fijo) → demo → lo que la hace distinta → ¿aún no convencido? → FAQ → foto ancha →
 beta → pie. En móvil no hay ningún scroll lateral: lo que no cabe va en un
 carrusel automático.
@@ -313,6 +313,16 @@ tarjetas pequeñas, 28px para tiles y paneles, 32px para el bloque de la beta,
   «Unirme a la beta» / «Join the beta».
 - **Gris:** píldora `--control` con texto tinta (Instagram, Rechazar cookies).
 - **Enlace:** azul texto terminado en «›».
+
+### Franja «Formamos parte de»
+Bajo el hero, antes del primer hilo: una etiqueta gris de 14px y, en fila fija y
+centrada, los logos de los programas en los que estamos (Google for Startups,
+Claude for Startups, U-Start Incuba y Las Rozas Innova). En ≤599px, dos por
+fila. Cada logo es el fichero oficial, con sus colores y sin retocar: las guías
+de marca de Google y de Anthropic no dejan cambiarlos, así que aquí no se aplica
+el azul único. Solo se iguala el peso óptico con el alto de cada uno. Sin
+enlaces ni animación. El texto dice «Formamos parte de», no «Con el respaldo
+de»: estar en un programa no es que nos avalen.
 
 ### Carrusel automático
 `autoCarousel()` en `app.js`: sin scroll lateral a mano. Avanza solo y en bucle
