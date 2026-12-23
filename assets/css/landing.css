@@ -883,3 +883,14 @@ img, video { max-width: 100%; }
 .appbar__t span { font-size: 13px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .appbar__go { flex: none; padding: 7px 15px; border-radius: var(--r-pill); background: var(--control); color: var(--accent-text); font-size: 14px; font-weight: 600; text-decoration: none; }
 @media (prefers-reduced-motion: reduce) { .appbar { transition: none; } }
+
+/* ===== Franja «Formamos parte de» =====
+   Programas que nos apoyan, bajo el hero. Cada logo es el fichero oficial, con sus
+   colores y sin retocar (sus guías de marca no dejan cambiarlos): solo se iguala el
+   peso óptico con el alto de cada uno. Sin enlaces. */
+.partners { padding-bottom: clamp(48px, 6vw, 80px); background: var(--bg); }
+.partners__t { margin: 0; text-align: center; font-size: 14px; font-weight: 500; line-height: 1.45; color: var(--muted); }
+.partners__row { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 28px 56px; margin: 22px 0 0; padding: 0; list-style: none; }
+/* El tamaño lo dan width y height de cada <img>: el alto se calcula solo y no hay salto al cargar */
+.partners__row img { display: block; max-width: 100%; height: auto; }
+@media (max-width: 599px) { .partners__row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); justify-items: center; gap: 30px 16px; } }
